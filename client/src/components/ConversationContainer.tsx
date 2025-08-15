@@ -49,7 +49,7 @@ export function ConversationContainer({
               </div>
             </div>
             <div className="flex items-center space-x-2 mt-2 text-xs text-gray-500">
-              <span>Model: GPT-2</span>
+              <span>Model: VersaLLM-7B</span>
               <span>•</span>
               <span>Just now</span>
             </div>

@@ -9,7 +9,7 @@ export function useTensorFlowModel() {
     memoryUsage: '0MB',
     tokenCount: 0,
     maxTokens: 2048,
-    modelName: 'GPT-2 (124M)'
+    modelName: 'VersaLLM-7B'
   });
 
   useEffect(() => {
@@ -26,7 +26,7 @@ export function useTensorFlowModel() {
           status: 'ready',
           progress: 100,
           memoryUsage: textGenerator.getMemoryUsage(),
-          modelName: `GPT-2 (124M) - ${textGenerator.getBackendInfo()}`
+          modelName: `VersaLLM-7B - ${textGenerator.getBackendInfo()}`
         }));
       } catch (error) {
         console.error('Failed to load model:', error);

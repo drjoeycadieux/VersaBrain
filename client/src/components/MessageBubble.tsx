@@ -34,7 +34,7 @@ export function MessageBubble({ message, onCopy, onRegenerate }: MessageBubblePr
         const codeContent = lines.slice(1).join('\n');
         
         return (
-          <div key={index} className="bg-code rounded-xl p-4 font-mono text-sm text-white overflow-x-auto my-3">
+          <div key={`code-${message.id}-${index}`} className="bg-code rounded-xl p-4 font-mono text-sm text-white overflow-x-auto my-3">
             <pre className="text-green-400">
               <code>{codeContent}</code>
             </pre>
@@ -43,7 +43,7 @@ export function MessageBubble({ message, onCopy, onRegenerate }: MessageBubblePr
       }
       
       return (
-        <span key={index} className="whitespace-pre-wrap">
+        <span key={`text-${message.id}-${index}`} className="whitespace-pre-wrap">
           {part}
         </span>
       );
