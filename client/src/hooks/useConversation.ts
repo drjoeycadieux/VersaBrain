@@ -14,7 +14,7 @@ export function useConversation() {
 
   const addMessage = useCallback((content: string, type: 'user' | 'assistant') => {
     const message: Message = {
-      id: Date.now().toString(),
+      id: `${type}-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`,
       content,
       timestamp: new Date(),
       type
