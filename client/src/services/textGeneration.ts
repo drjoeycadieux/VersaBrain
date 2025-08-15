@@ -96,10 +96,46 @@ export class TextGenerator {
       ];
     }
 
+    // HTML and web development requests
+    if (prompt.includes('html') || prompt.includes('webpage') || prompt.includes('website') || prompt.includes('web page')) {
+      return [
+        "I'll create a simple HTML structure for you:\n\n",
+        "```html\n",
+        "<!DOCTYPE html>\n",
+        "<html lang=\"en\">\n",
+        "<head>\n",
+        "    <meta charset=\"UTF-8\">\n",
+        "    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n",
+        "    <title>My Web Page</title>\n",
+        "    <style>\n",
+        "        body {\n",
+        "            font-family: Arial, sans-serif;\n",
+        "            max-width: 800px;\n",
+        "            margin: 0 auto;\n",
+        "            padding: 20px;\n",
+        "            line-height: 1.6;\n",
+        "        }\n",
+        "        h1 {\n",
+        "            color: #333;\n",
+        "            text-align: center;\n",
+        "        }\n",
+        "    </style>\n",
+        "</head>\n",
+        "<body>\n",
+        "    <h1>Welcome to My Website</h1>\n",
+        "    <p>This is a simple HTML page with basic styling.</p>\n",
+        "    <p>You can modify the content and styles as needed.</p>\n",
+        "</body>\n",
+        "</html>\n",
+        "```\n\n",
+        "This provides a complete HTML document with basic styling. ",
+        "Would you like me to add specific content or modify the structure?"
+      ];
+    }
+
     // Programming-related requests
     if (prompt.includes('function') || prompt.includes('code') || prompt.includes('python') || prompt.includes('javascript')) {
       const language = prompt.includes('python') ? 'python' : 'javascript';
-      const extension = language === 'python' ? 'py' : 'js';
       
       return [
         "I'll help you with that coding task. ",
